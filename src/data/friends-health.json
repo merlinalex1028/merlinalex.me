@@ -1,58 +1,58 @@
 {
   "https://example.com": {
     "status": "online",
-    "lastCheck": "2026-12-24T15:15:34.742Z",
+    "lastCheck": "2026-12-25T15:20:57.435Z",
     "statusCode": 200,
-    "responseTime": 159,
+    "responseTime": 87,
     "consecutiveFailures": 0
   },
   "https://dev.example.com": {
     "status": "offline",
-    "lastCheck": "2026-12-24T15:15:34.742Z",
+    "lastCheck": "2026-12-25T15:20:57.435Z",
     "statusCode": 0,
-    "responseTime": 31,
-    "consecutiveFailures": 201
+    "responseTime": 20,
+    "consecutiveFailures": 202
   },
   "https://rust.example.com": {
     "status": "offline",
-    "lastCheck": "2026-12-24T15:15:34.742Z",
+    "lastCheck": "2026-12-25T15:20:57.435Z",
     "statusCode": 0,
-    "responseTime": 29,
-    "consecutiveFailures": 201
+    "responseTime": 21,
+    "consecutiveFailures": 202
   },
   "https://anime.example.com": {
     "status": "offline",
-    "lastCheck": "2026-12-24T15:15:34.742Z",
+    "lastCheck": "2026-12-25T15:20:57.435Z",
     "statusCode": 0,
     "responseTime": 34,
-    "consecutiveFailures": 201
+    "consecutiveFailures": 202
   },
   "https://manga.example.com": {
     "status": "offline",
-    "lastCheck": "2026-12-24T15:15:34.742Z",
+    "lastCheck": "2026-12-25T15:20:57.435Z",
     "statusCode": 0,
-    "responseTime": 31,
-    "consecutiveFailures": 201
+    "responseTime": 34,
+    "consecutiveFailures": 202
   },
   "https://life.example.com": {
     "status": "offline",
-    "lastCheck": "2026-12-24T15:15:34.742Z",
+    "lastCheck": "2026-12-25T15:20:57.435Z",
     "statusCode": 0,
-    "responseTime": 30,
-    "consecutiveFailures": 201
+    "responseTime": 31,
+    "consecutiveFailures": 202
   },
   "https://craft.example.com": {
     "status": "offline",
-    "lastCheck": "2026-12-24T15:15:34.742Z",
+    "lastCheck": "2026-12-25T15:20:57.435Z",
     "statusCode": 0,
-    "responseTime": 38,
-    "consecutiveFailures": 201
+    "responseTime": 26,
+    "consecutiveFailures": 202
   },
   "https://offline-example.com": {
     "status": "offline",
-    "lastCheck": "2026-12-24T15:15:34.742Z",
+    "lastCheck": "2026-12-25T15:20:57.435Z",
     "statusCode": 0,
-    "responseTime": 45,
-    "consecutiveFailures": 201
+    "responseTime": 38,
+    "consecutiveFailures": 202
   }
 }
